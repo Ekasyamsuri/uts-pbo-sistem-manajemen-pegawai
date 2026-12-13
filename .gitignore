@@ -1,0 +1,15 @@
+# Hasil kompilasi Java
+bin/
+out/
+*.class
+
+# IDE & OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# File soal UTS lokal (tidak ikut di-push ke repo)
+UTS_Pemrograman Berorientasi Objek_IF504 (2).pdf
+UTS_Pemrograman Berorientasi Objek_IF504 (2).md
